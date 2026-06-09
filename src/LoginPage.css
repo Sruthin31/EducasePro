@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=DM+Sans:wght@400;500&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f5f5f5;
+    font-family: 'DM Sans',sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 400px;
+    min-height:600px;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 48px 36px 52px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+
+.title{
+    font-family: 'Sora',sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color:#1a1a2e;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    letter-spacing: -0.5px;
+}
+
+.title span{
+    color:#6c47ff;
+}
+
+.subtitle{
+    font-size: 14px;
+    color:#7a7a92;
+    line-height: 1.65;
+    margin-bottom: 36px;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.label{
+    font-size: 13px;
+    font-weight: 500;
+    color:#1a1a2e;
+    margin-bottom: 7px;
+}
+
+.input{
+    padding: 12px 14px;
+    border:1.5px solid #e2e2e2;
+    border-radius: 10px;
+    font-family: 'DM Sans',sans-serif;
+    font-size: 14px;
+    color:#1a1a2e;
+    outline: none;
+    transition: border-color 0.15s ease;
+    background: #fafafa;
+}
+
+.input::placeholder{
+    color:#b0b0be;
+}
+
+.input:focus{
+    border-color: #6c47ff;
+    background: #fff;
+}
+.btn{
+    width:100%;
+    padding:15px 24px;
+    border-radius: 12px;
+    font-family: 'DM Sans',sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: all 0.18s ease;
+    margin-top: 12px;
+}
+.btn-active{
+    transform: scale(0.98);
+}
+.btn-primary{
+    background: #6c47ff;
+    color: #ffffff;
+}
+.btn-primary:hover{
+    background: #5a35ee;
+}
+.btn-ghost{
+    background: transparent;
+    color:#7a7a92;
+    font-size: 14px;
+    padding: 10px;
+    margin-top: 4px;
+}
+.btn-ghost:hover{
+    color:#6c47ff;
+}
